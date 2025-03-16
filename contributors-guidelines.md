@@ -19,7 +19,7 @@ During this phase, it's important to properly match the requirements to existing
 
 ### Fork and develop
 
-The issue is properly groomed and everything is clear, you can go ahead and develop your section. To do so, you'll fork this repo and submit a PR once your work is ready.
+The issue is properly groomed and everything is clear, you can go ahead and develop your section. To do so, you'll fork this repo and work on it. Once you are done, you have to make sure your work is performant, you can assess this by producing two section pages, one which will contain one instance of your new section and another one which will contain 5 instances of it, then test the performance of these pages in lighthouse (Google Pagespeed). If the performance is above 95% you can submit a PR.
 
 When submitting the PR it's important that you add a description for the future users of this section and attach a 10s animated webp file to showcase the essentials of your section. This will be added to the release notes we produce.
 To put the relevant information when attributing this new feature to you, kindly add your name and contact information as a comment at the top of your section view component
