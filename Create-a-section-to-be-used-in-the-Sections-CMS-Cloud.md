@@ -13,7 +13,7 @@ The process is divided into two parts, which will be described in this document.
 
 **2. Plan and Track the Work**
 
-- [ ] Create a GitLab issue detailing:
+- [ ] Create a Github issue detailing:
 
      - [ ] The purpose and expected behavior of the section.
      - [ ] All necessary specifications and content fields.
