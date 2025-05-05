@@ -13,7 +13,7 @@ Sometimes you would even uncover a way of using existing sections to get to what
 
 ### Create an issue
 
-If we identify your idea as something that do require a new development, you'll create an issue to describe how the view will behave and how the form for data updates will work. What are the fields required, what's the type for each field and what are validation functions that should be implemented etc...
+If we identify your idea as something that do require a new development, you'll [create an issue](Create-a-section-to-be-used-in-the-Sections-CMS-Cloud) to describe how the view will behave and how the form for data updates will work. What are the fields required, what's the type for each field and what are validation functions that should be implemented etc...
 
 During this phase, it's important to properly match the requirements to existing components. This will avoid you to reinvent the wheel and it will also keep the performance of your section optimal.
 
